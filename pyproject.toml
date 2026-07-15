@@ -38,7 +38,12 @@ dependencies = [
     "Jinja2>=3.1",
     "Markdown>=3.7",
     "python-slugify>=8.0",
+    "typer>=0.16",
+    "rich>=14.0",
 ]
+
+[project.scripts]
+courseforge = "courseforge.cli.app:main"
 
 [project.optional-dependencies]
 dev = [
