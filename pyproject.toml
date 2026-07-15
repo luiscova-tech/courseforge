@@ -1,0 +1,65 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "courseforge"
+version = "0.1.0"
+description = "A content-first educational publishing engine."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+authors = [
+    { name = "Luis Cova" }
+]
+
+keywords = [
+    "publishing",
+    "education",
+    "markdown",
+    "documentation",
+    "podcast",
+    "course",
+    "learning"
+]
+
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+dependencies = [
+    "pydantic>=2.9",
+    "PyYAML>=6.0",
+    "Jinja2>=3.1",
+    "Markdown>=3.7",
+    "python-slugify>=8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+    "black>=24.0",
+    "mkdocs>=1.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/YOUR_GITHUB_USERNAME/courseforge"
+Repository = "https://github.com/YOUR_GITHUB_USERNAME/courseforge"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/courseforge"]
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
