@@ -1,5 +1,6 @@
 from .base import BaseModel
 from .chapter import Chapter
+from .library import Library
 from .node import Node
 from .part import Part
 from .section import Section
@@ -12,4 +13,5 @@ __all__ = [
     "Chapter",
     "Part",
     "Work",
+    "Library",
 ]
