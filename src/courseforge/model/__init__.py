@@ -3,6 +3,7 @@ from .chapter import Chapter
 from .node import Node
 from .part import Part
 from .section import Section
+from .work import Work
 
 __all__ = [
     "BaseModel",
@@ -10,4 +11,5 @@ __all__ = [
     "Section",
     "Chapter",
     "Part",
+    "Work",
 ]
