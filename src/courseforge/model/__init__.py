@@ -1,6 +1,7 @@
 from .base import BaseModel
 from .chapter import Chapter
 from .node import Node
+from .part import Part
 from .section import Section
 
 __all__ = [
@@ -8,4 +9,5 @@ __all__ = [
     "Node",
     "Section",
     "Chapter",
+    "Part",
 ]
