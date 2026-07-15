@@ -1,0 +1,13 @@
+intro:
+  - "Welcome back to the NAPLEX Daily Coach Audio Companion."
+  - "I'm glad you're here."
+
+topic:
+  - "Today's topic is {title}."
+
+section_intro:
+  - "Let's begin with {section}."
+
+outro:
+  - "That's all for today."
+  - "I'll see you in the next episode."
